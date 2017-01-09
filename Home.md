@@ -4,6 +4,7 @@ Welcome to the boxflow wiki!
 
 * Import reliability of connector tool (port drag and drop).
 * Use ``literal_eval`` for other parameters.
+* Support time dependent number generators (propagate self).
 * Batch updates both client and server side for better performance.
 * When in ``add_link`` in python, put param setting in try/except and issue 'remove_link' command on except (i.e prevent invalid connections).
 * Make a tool subclass that allows easier debugging.
