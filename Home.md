@@ -8,8 +8,8 @@ Welcome to the boxflow wiki!
 * Generalize ``Definitions`` and introduce ``BoxType``. Param support can be encapsulated as ``ParamSpecs``:
 
 ```python
-Registry.add('holoviews', some_class)      # Automatically put into Box.
-Registry.add('holoviews', BoxType(some_class, 
+Definitions.add('holoviews', some_class)      # Automatically put into Box.
+Definitions.add('holoviews', BoxType(some_class, 
        port_types={'foo': 'no-port', '     # From class attribute if not overridden
                    'bar': 'untyped_port',
                    'baz': 'rack-port'},    # For param.List
