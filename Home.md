@@ -6,10 +6,10 @@ Welcome to the boxflow wiki!
 * Define ``Registry`` and ``Box``:
 
 ```python
-Registry.add(some_class)                                               # Automatically put into Box.
-Registry.add(Box(some_class, no_ports=['foo'],                         # From class attribute if not overridden
-                             untyped_ports=['bar'], 
-                             buttons=[('Bang button', 'bang_method')]) # Buttons appear at the bottom.
+Registry.add('holoviews', some_class)                               # Automatically put into Box.
+Registry.add('holoviews', Box(some_class, no_ports=['foo'],         # From class attribute if not overridden
+                                           untyped_ports=['bar'], 
+                          buttons=[('Bang button', 'bang_method')]) # Buttons appear at the bottom.
 ```
 * Make a tool subclass that allows easier debugging.
 * Use ``literal_eval`` for other parameters.
