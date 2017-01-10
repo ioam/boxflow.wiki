@@ -16,6 +16,13 @@ Registry.add('holoviews', Box(some_class,
     buttons=[('Bang button', 'bang_method')]) # Buttons on the bottom.
 ```
 * Automatically turn ``ObjectSelector`` of strings into dropdowns.
+* Other object selectors could work, but would need repr(obj)->obj. Maybe with:
+
+```
+# Like instance.set_params but with mapping.
+# Maybe handles button calls?
+graph.update_instance(instance, params)
+```
 * Use ``literal_eval`` for other parameters.
 * Support time dependent number generators (propagate self).
 * Batch updates both client and server side for better performance.
