@@ -3,15 +3,19 @@ Welcome to the boxflow wiki!
 # TODO (ordered by priority)
 
 * Import reliability of connector tool (port drag and drop).
+* Make a tool subclass that allows easier debugging.
+
 * Define ``Registry`` and ``Box``:
 
 ```python
-Registry.add('holoviews', some_class)     # Automatically put into Box.
-Registry.add('holoviews', Box(some_class, no_ports=['foo'], 
-    untyped_ports=['bar'],   # From class attribute if not overridden
+Registry.add('holoviews', some_class)      # Automatically put into Box.
+Registry.add('holoviews', Box(some_class, 
+       port_types={'foo': 'no-port', '     # From class attribute if not overridden
+                   'bar': 'untyped_port',
+                   'baz': 'rack-port'},    # For param.List
     buttons=[('Bang button', 'bang_method')]) # Buttons on the bottom.
 ```
-* Make a tool subclass that allows easier debugging.
+* Automatically turn ``ObjectSelector`` of strings into dropdowns.
 * Use ``literal_eval`` for other parameters.
 * Support time dependent number generators (propagate self).
 * Batch updates both client and server side for better performance.
