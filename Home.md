@@ -5,16 +5,17 @@ Welcome to the boxflow wiki!
 * Import reliability of connector tool (port drag and drop).
 * Make a tool subclass that allows easier debugging.
 
-* Define ``Registry`` and ``Box``:
+* Generalize ``Definitions`` and introduce ``BoxType``. Param support can be encapsulated as ``ParamSpecs``:
 
 ```python
 Registry.add('holoviews', some_class)      # Automatically put into Box.
-Registry.add('holoviews', Box(some_class, 
+Registry.add('holoviews', BoxType(some_class, 
        port_types={'foo': 'no-port', '     # From class attribute if not overridden
                    'bar': 'untyped_port',
                    'baz': 'rack-port'},    # For param.List
     buttons=[('Bang button', 'bang_method')]) # Buttons on the bottom.
 ```
+* ``BoxType`` can instantiate to ``Box`` which can handle param validation/setting as well as buttons etc.
 * Automatically turn ``ObjectSelector`` of strings into dropdowns.
 * Other object selectors could work, but would need repr(obj)->obj. Maybe with:
 
